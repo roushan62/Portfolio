@@ -1,72 +1,37 @@
 # Roushan Kumar Gupta — Portfolio
 
-Personal portfolio of **Roushan Kumar Gupta**, Project Coordinator (Operations, Administration
-& Projects) at **FocusOn Interiors Pvt. Ltd.**, Delhi — turnkey commercial interior fit-out
-delivery across Bengaluru, Chennai, Pune and Delhi.
+Personal portfolio of **Roushan Kumar Gupta** (`Roushan Gupta`), Project Coordinator specializing in **Turnkey Commercial Interior Fit-Out & Industrial Construction Projects**, Delhi NCR, India.
 
-**Live:** https://roushan62.github.io/Portfolio/
+**Live Site:** https://roushan62.github.io/Portfolio/
 
 ---
 
-## Stack
+## Multi-Page Architecture (9 Individual Pages)
 
-Deliberately framework-free so it deploys to GitHub Pages with zero build step.
+### Header Navigation (5 Major Pages + Curriculum Vitae Modal)
+- `index.html` — **Home**: Hero (`Profile Home.png`), live portfolio metrics (`₹26+ Cr`, `~70,000 sq ft`), client trust marquee, featured multi-city projects slider, turnkey workflow tabs, and Curriculum Vitae preview strip.
+- `about.html` — **About**: Professional story (`Profile About.png`), executive snapshot, core operating principles, and formal education (`BBA — LPU Online`, `12th Science`).
+- `experience.html` — **Experience**: Detailed roles at **FocusOn Interiors Pvt. Ltd.** (May 2026 – Present) & **John Tech Engineers** (Nov 2023 – Apr 2026), RDash ERP adoption, and Best Performance Award.
+- `projects.html` — **Projects**: Filterable & searchable project portfolio (`17` turnkey fit-out & industrial contracts across India).
+- `contact.html` — **Contact**: Direct email (`roushangupta.work@gmail.com` / `roushank2515@gmail.com`), phone, LinkedIn, GitHub, copy-to-clipboard, and static email composer.
 
-| Layer | Choice |
-| --- | --- |
-| Markup | Semantic HTML5, single page |
-| Styling | Hand-written CSS3 with custom properties (no framework, no CDN) |
-| Behaviour | Vanilla JavaScript (~5 KB, no dependencies) |
-| Fonts | Inter + Manrope via Google Fonts |
-| Hosting | GitHub Pages (`.nojekyll`, static files served from the repo root) |
+### Footer Dossier Pages (4 Dedicated Pages)
+- `skills.html` — **Skills & Tools**: 5 CV competency pillars + ERP, reporting, accounting & design tools matrix.
+- `certifications.html` — **Certifications & Education**: Procore Certified PM (`ia825zta4c44`), Diploma in Industrial Safety Management, Skill India PSM, UniAthena CIQ, PMI GenAI, ADCA (`91%`) with interactive lightbox.
+- `builds.html` — **Systems & Builds**: `Managekaro`, `Attend-Focuson` (Google Apps Script HRM), `FocusOn PMS`, `AURA ERP`, `Arion Scaff Material Movement Dashboard.pbix`, `FreePDF Tools`, `TrioNest`, `Buildarch`, and site utilities.
+- `ventures.html` — **Ventures & Advisory**: Kamal Engineering, Nexora Spaces LLP, and LIC of India Advisory (`14914123`).
 
-There is **no backend, no contact form, no analytics and no tracking**. Every contact route is a
-plain `mailto:`, `tel:` or profile link.
+---
 
-## Design
+## Design & Technical Stack
 
-Light theme throughout — soft ivory canvas (`#FBF8F3`), deep navy structure (`#12263F`) and a
-single burnt-amber accent (`#B4531B`). Dark tones appear only as accent bands: the impact strip,
-contact section and footer. Card-based layout, generous whitespace, subtle hover states and
-`IntersectionObserver` scroll reveals that respect `prefers-reduced-motion`.
+- **Light Architectural Theme (Zero Dark Theme)**: Architectural Ivory (`#FAF8F4`), Limestone (`#F3EFE7`), Crisp Paper (`#FFFFFF`), Deep Slate Navy (`#132238`), and Burnt Terracotta (`#B85D2B`).
+- **Curriculum Vitae Modal**: Accessible across all 9 pages from both the top-right Header CTA and the right-edge floating `Curriculum Vitae` button, displaying `Roushan_Kumar_Gupta_CV.pdf` via fast page previews + embedded PDF viewer + direct download.
+- **Zero Dependencies / Zero Build Step**: Semantic HTML5, modular CSS3, and vanilla JavaScript deployed cleanly on GitHub Pages (`.nojekyll`).
+- **SEO**: Per-page canonical URLs, Open Graph/Twitter previews, `sitemap.xml`, `robots.txt`, and Schema.org `Person`, `WebSite`, `ProfilePage` & `BreadcrumbList` JSON-LD.
 
-## Sections
-
-Hero · Impact figures · About · Experience (timeline) · Ventures · Project portfolio (filterable)
-· Skills · Builds (GitHub work) · Education & certifications (with lightbox) · Contact
-
-## Structure
-
-```
-.
-├── index.html                 # the whole site
-├── assets/
-│   ├── css/styles.css         # design tokens + all styling
-│   ├── js/main.js             # nav, reveals, filters, lightbox, counters
-│   └── img/
-│       ├── favicon.svg
-│       ├── roushan-portrait.jpg / -sm.jpg
-│       └── certs/             # certificates (full + thumb)
-├── CV_ROUSHAN.pdf             # downloadable résumé
-├── .nojekyll
-└── README.md
-```
-
-## Content sourcing
-
-All content is drawn from the résumé, the previous version of this site, and public repositories
-on [github.com/roushan62](https://github.com/roushan62). Project names, values and client names
-appear exactly as recorded on the résumé; nothing is estimated or invented.
-
-## Local preview
-
-No build required — open `index.html`, or serve the folder:
+## Local Preview
 
 ```bash
 python3 -m http.server 8080
 ```
-
-## Deployment
-
-GitHub Pages serves the repository root on push to the default branch. No workflow or build
-step is needed.
